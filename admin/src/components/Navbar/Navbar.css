@@ -1,0 +1,20 @@
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 4%;
+}
+.navbar .logo{
+    width: max(10%,80px);
+}
+.navbar .profile{
+  width: 60px;            /* size change karo */
+  height: 60px;           /* same as width */
+  border-radius: 50%;      /* makes it circular */
+  object-fit: cover;       /* crop to fill without distortion */
+  display: block;          /* optional */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2); /* optional nice effect */
+  border: 3px solid white; /* optional border */
+}
+
+
